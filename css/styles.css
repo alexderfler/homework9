@@ -1,0 +1,19 @@
+body {
+  font-family: "SF Pro Text", sans-serif;
+  background: linear-gradient(180deg, #ebf4f5 0%, #b5c6e0 100%);
+}
+
+header,
+.display-1,
+.display-2,
+.display-3,
+.display-4,
+.display-5,
+.display-6,
+.card-title {
+  font-family: "SF Pro Display", sans-serif;
+}
+
+code {
+  font-family: "SF Mono", monospace;
+}

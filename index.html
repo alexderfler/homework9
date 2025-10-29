@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+            crossorigin="anonymous"
+        />
+        <link rel="stylesheet" href="css/fonts.css" />
+        <link rel="stylesheet" href="css/styles.css" />
+        <title>Alex Derfler's Portfolio</title>
+    </head>
+    <body>
+        <div class="container-fluid px-0">
+            <nav
+                class="navbar navbar-expand-lg navbar-light bg-light fixed-top py-3"
+            >
+                <div class="container-fluid">
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#lightNav"
+                        aria-controls="lightNav"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation"
+                    >
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="lightNav">
+                        <ul id="navList" class="navbar-nav ms-auto"></ul>
+                    </div>
+                </div>
+            </nav>
+
+            <header id="summary" class="container-fluid px-0 mt-5 pt-5">
+                <div class="container col-xxl-8 px-4 py-5">
+                    <div
+                        class="row flex-lg-row-reverse align-items-center g-5 py-5"
+                    >
+                        <div class="col-10 col-sm-8 col-lg-6">
+                            <img
+                                src="images/hero.png"
+                                class="d-block mx-lg-auto img-fluid rounded-4"
+                                alt="portrait placeholder"
+                                width="500"
+                                height="500"
+                                loading="lazy"
+                            />
+                        </div>
+                        <div class="col-lg-6">
+                            <h1
+                                class="display-4 fw-bold text-body-emphasis lh-1 mb-3"
+                            >
+                                Alexander Derfler
+                            </h1>
+                            <p class="fs-4 text-secondary fw-semibold mb-2">
+                                Information Systems Student &amp; Tech
+                                Enthusiast
+                            </p>
+                            <p
+                                id="greetingMessage"
+                                class="lead fw-normal text-body-secondary mb-4"
+                            ></p>
+                            <p class="fs-5 mb-4">
+                                I am currently pursuing a
+                                <strong>BBA in Information Systems</strong>
+                                at Northern Arizona University. I am passionate
+                                about
+                                <u>technology</u>
+                                ,
+                                <u>innovation</u>
+                                , and solving real-world problems through data
+                                and systems.
+                            </p>
+                            <p class="fs-5 mb-4">
+                                Detail-oriented Administrative Assistant and IT
+                                Support Specialist with experience in office
+                                management, customer service, and technical
+                                troubleshooting. Skilled in calendar management,
+                                data entry, correspondence handling, and IT
+                                support, ensuring smooth daily operations. Adept
+                                at problem-solving, multitasking, and
+                                prioritizing tasks efficiently in fast-paced
+                                environments.
+                            </p>
+                            <div
+                                class="d-grid gap-2 d-md-flex justify-content-md-start"
+                            >
+                                <a
+                                    id="downloadResume"
+                                    class="btn btn-primary btn-lg px-4 me-md-2"
+                                    href="https://drive.google.com/uc?export=download&id=1AB5yNMKYK-CKRDOxCoJwzZ_R1i7JVc31"
+                                >
+                                    Download Resume
+                                </a>
+                                <span
+                                    id="resumeDownloadCount"
+                                    class="align-self-center text-body-secondary"
+                                    >Downloads: 0</span
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="container py-5">
+                <div class="d-flex flex-column gap-4">
+                    <div
+                        id="experience"
+                        class="bg-light text-dark p-4 p-lg-5 rounded-4 shadow-sm"
+                    >
+                        <h2
+                            class="display-6 fw-bold text-center text-lg-start mb-4"
+                        >
+                            Experience
+                        </h2>
+                        <div
+                            id="experienceCards"
+                            class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4"
+                        ></div>
+                    </div>
+                    <div
+                        id="education"
+                        class="bg-light text-dark p-4 p-lg-5 rounded-4 shadow-sm"
+                    >
+                        <h2
+                            class="display-6 fw-bold text-center text-lg-start mb-4"
+                        >
+                            Education
+                        </h2>
+                        <div class="table-responsive">
+                            <table
+                                class="table table-striped table-hover align-middle"
+                            >
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Institution</th>
+                                        <th scope="col">Program</th>
+                                        <th scope="col">Years</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="educationTableBody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div
+                        id="skills"
+                        class="bg-light text-dark p-4 p-lg-5 rounded-4 shadow-sm"
+                    >
+                        <h2
+                            class="display-6 fw-bold text-center text-lg-start mb-4"
+                        >
+                            Skills
+                        </h2>
+                        <div
+                            class="card bg-light text-dark shadow-sm border-0 rounded-4"
+                        >
+                            <div class="card-body p-4 p-lg-5">
+                                <form
+                                    id="addSkillForm"
+                                    class="row g-3 align-items-center mb-4"
+                                >
+                                    <div class="col-12 col-md-8 col-lg-9">
+                                        <label
+                                            class="visually-hidden"
+                                            for="newSkill"
+                                            >Add a skill</label
+                                        >
+                                        <input
+                                            type="text"
+                                            id="newSkill"
+                                            class="form-control"
+                                            placeholder="Add a new skill"
+                                            autocomplete="off"
+                                        />
+                                    </div>
+                                    <div
+                                        class="col-12 col-md-4 col-lg-3 d-grid"
+                                    >
+                                        <button
+                                            type="submit"
+                                            id="addSkillButton"
+                                            class="btn btn-primary"
+                                        >
+                                            Add Skill
+                                        </button>
+                                    </div>
+                                </form>
+                                <ul
+                                    id="skillsList"
+                                    class="list-unstyled mb-0 d-flex flex-wrap gap-2"
+                                ></ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        id="projects"
+                        class="bg-light text-dark p-4 p-lg-5 rounded-4 shadow-sm"
+                    >
+                        <div
+                            class="d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3 mb-4"
+                        >
+                            <h2
+                                class="display-6 fw-bold text-center text-lg-start mb-0"
+                            >
+                                Projects
+                            </h2>
+                            <div class="d-flex align-items-center gap-2">
+                                <label
+                                    for="projectSort"
+                                    class="form-label mb-0 fw-semibold text-secondary"
+                                >
+                                    Sort by
+                                </label>
+                                <select
+                                    id="projectSort"
+                                    class="form-select form-select-sm w-auto"
+                                >
+                                    <option value="asc">Deadline: Soonest</option>
+                                    <option value="desc">Deadline: Latest</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div id="projectsList" class="row g-4"></div>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="footer bg-light bg-gradient text-dark py-4 mt-5">
+                <div class="container">
+                    <div
+                        class="d-flex flex-wrap justify-content-center align-items-center gap-3"
+                    >
+                        <span class="fw-semibold">Email:</span>
+                        <a
+                            href="mailto:ard582@nau.edu"
+                            class="link-dark text-decoration-underline"
+                            >ard582@nau.edu</a
+                        >
+                        <span class="fw-semibold">Phone:</span>
+                        <a
+                            href="tel:19281234567"
+                            class="link-dark text-decoration-underline"
+                            >(928) 123 - 4567</a
+                        >
+                        <a
+                            class="btn btn-outline-secondary"
+                            href="https://linkedin.com/in/alex-derfler-3957a3199"
+                            >LinkedIn</a
+                        >
+                        <a
+                            class="btn btn-outline-secondary"
+                            href="https://github.com/alexderfler"
+                            >GitHub</a
+                        >
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script src="js/data.js"></script>
+        <script src="js/render.js"></script>
+        <script src="js/events.js"></script>
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>
